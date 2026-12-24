@@ -4,12 +4,12 @@
  <linearGradient id="night" x2="1" y2=".45"><stop stop-color="#071427"/><stop offset="1" stop-color="#12264d"/></linearGradient>
  <linearGradient id="silk"><stop stop-color="#47eee1" stop-opacity="0"/><stop offset=".32" stop-color="#47eee1"/><stop offset=".72" stop-color="#639bff"/><stop offset="1" stop-color="#be98ff"/></linearGradient>
  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#8dbbfd" opacity=".2"/></pattern>
- <clipPath id="typing"><rect width="530" height="48"/></clipPath>
+ <clipPath id="typing"><rect width="565" height="48"/></clipPath>
  <style>
  .line{animation:type 20s infinite;opacity:0}
  @keyframes type{0%,19.99%{opacity:1}20%,100%{opacity:0}}
  #typing rect{animation:reveal 4s steps(30) infinite}
- @keyframes reveal{0%{width:0}45%,89%{width:530px}100%{width:0}}
+ @keyframes reveal{0%{width:0}45%,89%{width:565px}100%{width:0}}
  .wave{animation:drift 8s ease-in-out infinite alternate}
  @keyframes drift{to{transform:translateY(-12px)}}
  @media(prefers-reduced-motion:reduce){.line,#typing rect,.wave{animation:none}.line:first-child{opacity:1}}
@@ -17,50 +17,79 @@
 </defs>
 <rect width="960" height="248" rx="20" fill="url(#night)"/>
 <path fill="url(#dots)" d="M515 0H960V248H515Z"/>
-<g class="wave" stroke="url(#silk)" fill="none" stroke-width="1.5">
-<path d="M555 180 C650 260 682 -175 804 118 S955 185 1030 98"/>
-<path d="M555 178 C650 254 682 -165 804 120 S955 179 1030 101"/>
-<path d="M555 176 C650 248 682 -155 804 122 S955 173 1030 104"/>
-<path d="M555 174 C650 242 682 -145 804 124 S955 167 1030 107"/>
-<path d="M555 172 C650 236 682 -135 804 126 S955 161 1030 110"/>
-<path d="M555 170 C650 230 682 -125 804 128 S955 155 1030 113"/>
-<path d="M555 168 C650 224 682 -115 804 130 S955 149 1030 116"/>
-<path d="M555 166 C650 218 682 -105 804 132 S955 143 1030 119"/>
-<path d="M555 164 C650 212 682 -95 804 134 S955 137 1030 122"/>
-<path d="M555 162 C650 206 682 -85 804 136 S955 131 1030 125"/>
-<path d="M555 160 C650 200 682 -75 804 138 S955 125 1030 128"/>
-<path d="M555 158 C650 194 682 -65 804 140 S955 119 1030 131"/>
-<path d="M555 156 C650 188 682 -55 804 142 S955 113 1030 134"/>
-<path d="M555 154 C650 182 682 -45 804 144 S955 107 1030 137"/>
-<path d="M555 152 C650 176 682 -35 804 146 S955 101 1030 140"/>
-<path d="M555 150 C650 170 682 -25 804 148 S955 95 1030 143"/>
-<path d="M555 148 C650 164 682 -15 804 150 S955 89 1030 146"/>
-<path d="M555 146 C650 158 682 -5 804 152 S955 83 1030 149"/>
-<path d="M555 144 C650 152 682 5 804 154 S955 77 1030 152"/>
-<path d="M555 142 C650 146 682 15 804 156 S955 71 1030 155"/>
-<path d="M555 140 C650 140 682 25 804 158 S955 65 1030 158"/>
-<path d="M555 138 C650 134 682 35 804 160 S955 59 1030 161"/>
-<path d="M555 136 C650 128 682 45 804 162 S955 53 1030 164"/>
-<path d="M555 134 C650 122 682 55 804 164 S955 47 1030 167"/>
-<path d="M555 132 C650 116 682 65 804 166 S955 41 1030 170"/>
-<path d="M555 130 C650 110 682 75 804 168 S955 35 1030 173"/>
-<path d="M555 128 C650 104 682 85 804 170 S955 29 1030 176"/>
-<path d="M555 126 C650 98 682 95 804 172 S955 23 1030 179"/>
-<path d="M555 124 C650 92 682 105 804 174 S955 17 1030 182"/>
-<path d="M555 122 C650 86 682 115 804 176 S955 11 1030 185"/>
-<path d="M555 120 C650 80 682 125 804 178 S955 5 1030 188"/>
-<path d="M555 118 C650 74 682 135 804 180 S955 -1 1030 191"/>
-<path d="M555 116 C650 68 682 145 804 182 S955 -7 1030 194"/>
-<path d="M555 114 C650 62 682 155 804 184 S955 -13 1030 197"/>
-<path d="M555 112 C650 56 682 165 804 186 S955 -19 1030 200"/>
-<path d="M555 110 C650 50 682 175 804 188 S955 -25 1030 203"/>
+<g opacity=".38" class="wave" stroke="url(#silk)" fill="none" stroke-width="1.5">
+<path d="M565 180 C650 260 682 -175 804 118 S955 185 1030 98"/>
+<path d="M565 178 C650 254 682 -165 804 120 S955 179 1030 101"/>
+<path d="M565 176 C650 248 682 -155 804 122 S955 173 1030 104"/>
+<path d="M565 174 C650 242 682 -145 804 124 S955 167 1030 107"/>
+<path d="M565 172 C650 236 682 -135 804 126 S955 161 1030 110"/>
+<path d="M565 170 C650 230 682 -125 804 128 S955 155 1030 113"/>
+<path d="M565 168 C650 224 682 -115 804 130 S955 149 1030 116"/>
+<path d="M565 166 C650 218 682 -105 804 132 S955 143 1030 119"/>
+<path d="M565 164 C650 212 682 -95 804 134 S955 137 1030 122"/>
+<path d="M565 162 C650 206 682 -85 804 136 S955 131 1030 125"/>
+<path d="M565 160 C650 200 682 -75 804 138 S955 125 1030 128"/>
+<path d="M565 158 C650 194 682 -65 804 140 S955 119 1030 131"/>
+<path d="M565 156 C650 188 682 -55 804 142 S955 113 1030 134"/>
+<path d="M565 154 C650 182 682 -45 804 144 S955 107 1030 137"/>
+<path d="M565 152 C650 176 682 -35 804 146 S955 101 1030 140"/>
+<path d="M565 150 C650 170 682 -25 804 148 S955 95 1030 143"/>
+<path d="M565 148 C650 164 682 -15 804 150 S955 89 1030 146"/>
+<path d="M565 146 C650 158 682 -5 804 152 S955 83 1030 149"/>
+<path d="M565 144 C650 152 682 5 804 154 S955 77 1030 152"/>
+<path d="M565 142 C650 146 682 15 804 156 S955 71 1030 155"/>
+<path d="M565 140 C650 140 682 25 804 158 S955 65 1030 158"/>
+<path d="M565 138 C650 134 682 35 804 160 S955 59 1030 161"/>
+<path d="M565 136 C650 128 682 45 804 162 S955 53 1030 164"/>
+<path d="M565 134 C650 122 682 55 804 164 S955 47 1030 167"/>
+<path d="M565 132 C650 116 682 65 804 166 S955 41 1030 170"/>
+<path d="M565 130 C650 110 682 75 804 168 S955 35 1030 173"/>
+<path d="M565 128 C650 104 682 85 804 170 S955 29 1030 176"/>
+<path d="M565 126 C650 98 682 95 804 172 S955 23 1030 179"/>
+<path d="M565 124 C650 92 682 105 804 174 S955 17 1030 182"/>
+<path d="M565 122 C650 86 682 115 804 176 S955 11 1030 185"/>
+<path d="M565 120 C650 80 682 125 804 178 S955 5 1030 188"/>
+<path d="M565 118 C650 74 682 135 804 180 S955 -1 1030 191"/>
+<path d="M565 116 C650 68 682 145 804 182 S955 -7 1030 194"/>
+<path d="M565 114 C650 62 682 155 804 184 S955 -13 1030 197"/>
+<path d="M565 112 C650 56 682 165 804 186 S955 -19 1030 200"/>
+<path d="M565 110 C650 50 682 175 804 188 S955 -25 1030 203"/>
+</g>
+<g transform="translate(762 124) rotate(-22)" fill="none" stroke="#71e9fa"><ellipse cy="-92.57" rx="16.32" ry="1.74" opacity=".22"/>
+<ellipse cy="-88.33" rx="32.15" ry="3.42" opacity=".22"/>
+<ellipse cy="-81.41" rx="47.00" ry="5.00" opacity=".22"/>
+<ellipse cy="-72.01" rx="60.42" ry="6.43" opacity=".22"/>
+<ellipse cy="-60.42" rx="72.01" ry="7.66" opacity=".22"/>
+<ellipse cy="-47.00" rx="81.41" ry="8.66" opacity=".22"/>
+<ellipse cy="-32.15" rx="88.33" ry="9.40" opacity=".22"/>
+<ellipse cy="-16.32" rx="92.57" ry="9.85" opacity=".22"/>
+<ellipse cy="0.00" rx="94.00" ry="10.00" opacity=".22"/>
+<ellipse cy="16.32" rx="92.57" ry="9.85" opacity=".22"/>
+<ellipse cy="32.15" rx="88.33" ry="9.40" opacity=".22"/>
+<ellipse cy="47.00" rx="81.41" ry="8.66" opacity=".22"/>
+<ellipse cy="60.42" rx="72.01" ry="7.66" opacity=".22"/>
+<ellipse cy="72.01" rx="60.42" ry="6.43" opacity=".22"/>
+<ellipse cy="81.41" rx="47.00" ry="5.00" opacity=".22"/>
+<ellipse cy="88.33" rx="32.15" ry="3.42" opacity=".22"/>
+<ellipse cy="92.57" rx="16.32" ry="1.74" opacity=".22"/>
+<ellipse rx="16.3" ry="94" opacity=".36"/>
+<ellipse rx="32.1" ry="94" opacity=".36"/>
+<ellipse rx="47.0" ry="94" opacity=".36"/>
+<ellipse rx="60.4" ry="94" opacity=".36"/>
+<ellipse rx="72.0" ry="94" opacity=".36"/>
+<ellipse rx="81.4" ry="94" opacity=".36"/>
+<ellipse rx="88.3" ry="94" opacity=".36"/>
+<ellipse rx="92.6" ry="94" opacity=".36"/>
+<ellipse rx="94.0" ry="94" opacity=".36"/>
+<ellipse rx="153" ry="39" stroke="#adf6ff" stroke-dasharray="3 6" opacity=".8"/>
+<g fill="#82ffde" stroke="#68f5e8"><circle cx="153" r="4"/><circle cx="-153" r="4"/><circle cx="153" r="10" opacity=".2"/></g>
 </g>
 <g font-family="Arial, sans-serif">
 <circle cx="49" cy="54" r="6" fill="#57ebd1"/>
 <text x="68" y="61" fill="#72efde" font-weight="bold" letter-spacing="3" font-size="24">AI ENGINEER  /  TMS</text>
 <text x="39" y="137" fill="#f5f9ff" font-size="58" font-weight="700" letter-spacing="-2">Vo Hoang Minh Tri</text>
 </g>
-<g transform="translate(43 164)" clip-path="url(#typing)" font-family="Consolas, monospace" font-size="26" fill="#acd1ff">
+<g transform="translate(43 164)" clip-path="url(#typing)" font-family="Consolas, monospace" font-size="28" fill="#acd1ff">
 <text class="line" y="32" style="animation-delay:-20s">Computer Vision _</text>
 <text class="line" y="32" style="animation-delay:-16s">Vietnamese Voice Agents _</text>
 <text class="line" y="32" style="animation-delay:-12s">Medical Imaging _</text>

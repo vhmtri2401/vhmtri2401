@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="180" viewBox="0 -4 384 180">
+<title>LifeMate · 1st of 2,300 teams</title>
+<defs>
+<radialGradient id="glow" cx=".83" cy=".48" r=".65"><stop stop-color="#ffd581" stop-opacity=".16"/><stop offset="1" stop-color="#ffd581" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".8" fill="#ffd581" opacity=".25"/></pattern>
+<style>@keyframes pulse{to{transform:scaleY(.28)}}@keyframes scan{to{transform:translateY(82px)}}@keyframes stream{to{stroke-dashoffset:-48}}
+.bar{animation:pulse 1s ease-in-out infinite alternate;transform-origin:0 88px}.scan{animation:scan 3.6s ease-in-out infinite alternate}.flow{animation:stream 5s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+</defs>
+<rect width="384" height="172" rx="14" fill="#0c1b33"/>
+<rect width="384" height="172" rx="14" fill="url(#glow)"/>
+<path d="M224 6H378V166H224Z" fill="url(#grid)"/>
+<g font-family="Arial,sans-serif">
+<text x="21" y="29" font-size="11" font-weight="bold" letter-spacing="1.45" fill="#ffd581">ZALO AI CHALLENGE   /   2026</text>
+<text x="20" y="65" font-weight="bold" font-size="27" fill="#f6faff">LifeMate</text>
+<text x="20" y="122" font-weight="bold" font-size="39" fill="#ffd581">1st</text>
+<text x="22" y="147" font-size="15" fill="#deebff">of 2,300 teams</text>
+</g>
+<g fill="none" stroke="#ffd581" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path class="bar" style="animation-delay:-0.00s" d="M230 85.0v6.0" stroke-width="3"/>
+<path class="bar" style="animation-delay:-0.23s" d="M235 81.3v13.3" stroke-width="3"/>
+<path class="bar" style="animation-delay:-0.46s" d="M240 73.1v29.8" stroke-width="3"/>
+<path class="bar" style="animation-delay:-0.69s" d="M245 66.9v42.3" stroke-width="3"/>
+<path class="bar" style="animation-delay:-0.92s" d="M250 69.2v37.6" stroke-width="3"/>
+<path class="bar" style="animation-delay:-1.15s" d="M255 82.3v11.5" stroke-width="3"/>
+<path class="bar" style="animation-delay:-1.38s" d="M260 67.8v40.3" stroke-width="3"/>
+<path class="bar" style="animation-delay:-1.61s" d="M265 49.9v76.3" stroke-width="3"/>
+<path class="bar" style="animation-delay:-1.84s" d="M270 43.2v89.7" stroke-width="3"/>
+<path class="bar" style="animation-delay:-2.07s" d="M275 52.7v70.5" stroke-width="3"/>
+<path class="bar" style="animation-delay:-2.30s" d="M280 76.4v23.2" stroke-width="3"/>
+<path class="bar" style="animation-delay:-2.53s" d="M285 64.9v46.2" stroke-width="3"/>
+<path class="bar" style="animation-delay:-2.76s" d="M290 42.8v90.4" stroke-width="3"/>
+<path class="bar" style="animation-delay:-2.99s" d="M295 36.6v102.9" stroke-width="3"/>
+<path class="bar" style="animation-delay:-3.22s" d="M300 48.4v79.2" stroke-width="3"/>
+<path class="bar" style="animation-delay:-3.45s" d="M305 72.7v30.6" stroke-width="3"/>
+<path class="bar" style="animation-delay:-3.68s" d="M310 71.0v33.9" stroke-width="3"/>
+<path class="bar" style="animation-delay:-3.91s" d="M315 53.5v69.0" stroke-width="3"/>
+<path class="bar" style="animation-delay:-4.14s" d="M320 50.4v75.3" stroke-width="3"/>
+<path class="bar" style="animation-delay:-4.37s" d="M325 60.3v55.4" stroke-width="3"/>
+<path class="bar" style="animation-delay:-4.60s" d="M330 76.2v23.6" stroke-width="3"/>
+<path class="bar" style="animation-delay:-4.83s" d="M335 80.5v15.0" stroke-width="3"/>
+<path class="bar" style="animation-delay:-5.06s" d="M340 75.4v25.1" stroke-width="3"/>
+<path class="bar" style="animation-delay:-5.29s" d="M345 78.6v18.7" stroke-width="3"/>
+<path class="bar" style="animation-delay:-5.52s" d="M350 85.0v6.0" stroke-width="3"/>
+</g>
+</svg>
